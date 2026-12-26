@@ -38,6 +38,7 @@
 
   /**
    * Load Resident Portal URL from host.cfg (HOST=...) → http://HOST:3000
+   * A link may add a page of the portal with data-portal-path.
    */
   function initResidentPortal() {
     var portalLinks = document.querySelectorAll(
@@ -65,7 +66,7 @@
         var portalUrl = "http://" + host + ":3000";
 
         portalLinks.forEach(function (link) {
-          link.href = portalUrl;
+          link.href = portalUrl + (link.getAttribute("data-portal-path") || "");
           link.setAttribute("rel", "noopener noreferrer");
         });
       })
