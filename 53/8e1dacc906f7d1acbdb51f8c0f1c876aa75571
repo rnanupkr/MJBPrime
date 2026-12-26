@@ -1,0 +1,23 @@
+contact.html
+  s_648d0a0d873eab::t_97e886cfa6795b 59
+index.html
+  s_648d0a0d873eab::t_7ef66594a58991 59,175
+rules.html
+  s_648d0a0d873eab::t_eaf660a2610b7a 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "538e1dacc906f7d1acbdb51f8c0f1c876aa75571",
+  "prompts": {},
+  "sessions": {
+    "s_648d0a0d873eab": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8d546944-541f-465f-80d7-66bd7f870246",
+        "model": "auto-smart"
+      },
+      "human_author": "anupku3_cisco <anupku3@cisco.com>"
+    }
+  }
+}
